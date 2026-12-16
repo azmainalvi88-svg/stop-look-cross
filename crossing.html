@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stop, Look &amp; Cross — Mission 1 graybox</title>
+  <script type="module" crossorigin src="./assets/crossing-QjM1CmwZ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
+  <link rel="modulepreload" crossorigin href="./assets/walker-D0kpVwk5.js">
+  <link rel="stylesheet" crossorigin href="./assets/crossing-BoZ9TCc3.css">
+</head>
+<body>
+<div id="stage">
+  <div id="game"></div>
+  <div id="top">
+    <div id="speech"><b>Guardian</b><span id="message"></span></div>
+    <ol id="checks">
+      <li id="c-stop">Stop</li><li id="c-signal">Green man</li>
+      <li id="c-look1">Look right</li><li id="c-look2">Look left</li><li id="c-look3">Look right</li>
+    </ol>
+  </div>
+  <div id="hint"><span id="hint-text"></span><i id="hint-bar"></i></div>
+  <div id="pad">
+    <button data-key="up" aria-label="Walk up">▲</button>
+    <button data-key="left" aria-label="Walk left">◀</button>
+    <button data-key="down" aria-label="Walk down">▼</button>
+    <button data-key="right" aria-label="Walk right">▶</button>
+  </div>
+  <div id="looks">
+    <button data-key="lookLeft">👀 Look LEFT<small>press Q</small></button>
+    <button data-key="lookRight">Look RIGHT 👀<small>press E</small></button>
+  </div>
+  <div id="result" hidden>
+    <div class="card">
+      <h2>You crossed safely!</h2>
+      <p id="summary"></p>
+      <ul id="mistakes"></ul>
+      <button id="again">Play again (R)</button>
+    </div>
+  </div>
+  <pre id="debug" hidden></pre>
+</div>
+</body>
+</html>
